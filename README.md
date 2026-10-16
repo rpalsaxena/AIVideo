@@ -6,6 +6,18 @@ An automated pipeline for generating **AI-driven avatar talking-head videos** fr
 
 ---
 
+## 🎥 Demo
+
+**Input image → Output video** (10s sample, generated in ~10 min on A100):
+
+| Reference Avatar | Generated Video (10s) |
+|:---:|:---:|
+| ![Avatar](assets/avatar_original.jpg) | [▶ Watch sample_output_10s.mp4](assets/sample_output_10s.mp4) |
+
+> *Full production run (~55s audio) generates in ~41 min. See [Section 5](#5-running-the-pipeline).*
+
+---
+
 ## 📋 Table of Contents
 
 1. [System Requirements](#1-system-requirements)

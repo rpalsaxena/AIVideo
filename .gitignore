@@ -1,30 +1,78 @@
-# Large binary files — do NOT commit to git
+# ==============================================================================
+# LongCat Avatar Video Pipeline — .gitignore
+# ==============================================================================
+
+# ── Large model weights (~30 GB) ──────────────────────────────────────────────
+# Downloaded by scripts/bootstrap.sh on fresh instances
 weights/
-.venv/
+
+# ── Upstream model repository ─────────────────────────────────────────────────
+# Cloned by scripts/bootstrap.sh
 LongCat-Video/
 
-# Generated outputs — commit selectively
+# ── Python virtual environment ────────────────────────────────────────────────
+# Rebuilt by scripts/bootstrap.sh
+.venv/
+
+# ── Generated video outputs ───────────────────────────────────────────────────
+# All generated outputs are excluded (large binary files)
+# Exception: assets/sample_output_10s.mp4 is tracked as a demo
 outputs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+# Allow the sample demo video
+!assets/sample_output_10s.mp4
 
-# Temp files
+# ── Audio files ───────────────────────────────────────────────────────────────
+# Production audio is private — bring your own audio
+inputs/audio/
+*.mp3
+*.wav
+*.flac
+*.m4a
+
+# ── Input images (keep only the canonical reference) ─────────────────────────
+# Resized variants are auto-generated; only avatar_original.jpg is tracked
+inputs/images/avatar_480p_landscape.jpg
+inputs/images/avatar_480p_portrait.jpg
+# To exclude ALL input images instead, uncomment:
+# inputs/images/
+
+# ── Temp / runtime files ─────────────────────────────────────────────────────
 audio_temp_file/
-/tmp/
+/tmp/temp_speech_*.wav
 
-# Python
+# ── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+outputs/*.log
+
+# ── Python artifacts ─────────────────────────────────────────────────────────
 __pycache__/
 *.py[cod]
 *.pyo
+*.pyd
 *.egg-info/
 .eggs/
+dist/
+build/
+*.egg
 
-# Logs
-*.log
-
-# OS
+# ── OS metadata ───────────────────────────────────────────────────────────────
 .DS_Store
+.DS_Store?
 Thumbs.db
+ehthumbs.db
 
-# IDE
+# ── IDE / editor ─────────────────────────────────────────────────────────────
 .vscode/
 .idea/
 *.swp
+*.swo
+*~
+
+# ── Environment / secrets ─────────────────────────────────────────────────────
+.env
+.env.*
+*.secret
