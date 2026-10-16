@@ -1,0 +1,30 @@
+# Large binary files — do NOT commit to git
+weights/
+.venv/
+LongCat-Video/
+
+# Generated outputs — commit selectively
+outputs/
+
+# Temp files
+audio_temp_file/
+/tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.eggs/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp

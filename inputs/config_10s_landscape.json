@@ -1,0 +1,7 @@
+{
+  "prompt": "An Arabian male animated 3D character with friendly brown eyes, neat black beard and mustache, wearing a crisp traditional white ghutra with black rope agal and white thobe with tassel, standing and speaking calmly facing the camera in a modern minimalist bright studio, high quality, natural lip-synchronization, subtle lifelike head and shoulder gestures, clean studio lighting.",
+  "cond_image": "/home/geekyrahul/AIVideo/inputs/images/avatar_480p_landscape.jpg",
+  "cond_audio": {
+    "person1": "/home/geekyrahul/AIVideo/inputs/audio/speech_10s.mp3"
+  }
+}

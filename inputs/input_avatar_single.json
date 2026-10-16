@@ -1,0 +1,7 @@
+{
+  "prompt": "An Arabian male character wearing a white ghutra, black agal, and white thobe, speaking in a professional briefing studio with soft neutral studio background, 3D stylized character animation, sharp focus, natural lip movement, subtle head motion, professional lighting.",
+  "cond_image": "/home/geekyrahul/AIVideo/avatar.jpg",
+  "cond_audio": {
+    "person1": "/home/geekyrahul/AIVideo/stock_results_briefing_english_arabian_male_20s.mp3"
+  }
+}
